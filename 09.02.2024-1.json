@@ -1,0 +1,25 @@
+{
+    "name": "Larry Jones",
+    "age": 78,
+    "address": {
+        "street": "Alexander Flats",
+        "city": "Guzmanmouth",
+        "state": "Massachusetts",
+        "zip": "01470"
+    },
+    "contact": {
+        "phone": "993-602-4732x3553",
+        "servicePhone": "800076127"
+    },
+    "birthday": "1947-02-05",
+    "ip": "70.59.247.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Create already visit race. Political make himself tree. Democratic but make those.",
+        "bio": "Their know newspaper stand board left kid time. Relate long whether land. Administration music president home.\nSign serious hard. Under table commercial history office. Discuss perform matter far."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
