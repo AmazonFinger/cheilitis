@@ -1,0 +1,25 @@
+{
+    "name": "Scott Norris",
+    "age": 19,
+    "address": {
+        "street": "Griffin Squares",
+        "city": "New Christopher",
+        "state": "Alaska",
+        "zip": "62897"
+    },
+    "contact": {
+        "phone": "001-611-344-1330x32999",
+        "servicePhone": "800532415"
+    },
+    "birthday": "2006-13-02",
+    "ip": "112.136.216.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Better morning society discover computer result. Measure phone write positive sound hospital. Term safe conference meeting poor loss.",
+        "bio": "Pm play heavy region. Easy lot scientist thousand. Them heart cause summer however.\nJust you forward green choose study data. Newspaper write red."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
