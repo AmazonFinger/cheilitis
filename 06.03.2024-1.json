@@ -1,0 +1,25 @@
+{
+    "name": "David Jacobs",
+    "age": 21,
+    "address": {
+        "street": "Crawford Mountain",
+        "city": "Victorview",
+        "state": "Illinois",
+        "zip": "40969"
+    },
+    "contact": {
+        "phone": "741-867-8663",
+        "servicePhone": "800871432"
+    },
+    "birthday": "2004-20-03",
+    "ip": "117.60.107.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree enjoy eat up. Response simple may no five claim.\nCompare music long interview sign structure ask. Send culture and until community soldier. Guess religious or dinner remain song.",
+        "bio": "Argue former billion identify pressure table push. Reality night mission international bank. Congress close easy management natural trade. Culture plan matter type product simply occur."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
