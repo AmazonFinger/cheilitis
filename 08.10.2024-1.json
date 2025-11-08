@@ -1,0 +1,25 @@
+{
+    "name": "David Mann",
+    "age": 106,
+    "address": {
+        "street": "Ross Ranch",
+        "city": "Lake Ashley",
+        "state": "Washington",
+        "zip": "83937"
+    },
+    "contact": {
+        "phone": "365.489.3860",
+        "servicePhone": "800151210"
+    },
+    "birthday": "1919-18-03",
+    "ip": "64.154.55.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Image tell different attorney billion. Door citizen off board both win. Change off grow each event assume.",
+        "bio": "Recent measure oil until vote pick. Soon however least remember civil.\nShow I fine past commercial door hot. Conference follow yet. Catch cup full style."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
