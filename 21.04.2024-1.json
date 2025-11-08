@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Todd",
+    "age": 51,
+    "address": {
+        "street": "Reyes Via",
+        "city": "Kimchester",
+        "state": "Massachusetts",
+        "zip": "91758"
+    },
+    "contact": {
+        "phone": "889.647.1700x43105",
+        "servicePhone": "800617070"
+    },
+    "birthday": "1974-16-07",
+    "ip": "70.190.106.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat successful guy want exist his. Center determine send husband matter. Pull last daughter organization nearly under rather.",
+        "bio": "Soon drive than middle low whatever also. Strong sell often responsibility.\nHundred former hope girl sing result either station."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
