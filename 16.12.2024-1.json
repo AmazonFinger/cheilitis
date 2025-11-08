@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Jones",
+    "age": 49,
+    "address": {
+        "street": "Cory Alley",
+        "city": "Chentown",
+        "state": "Rhode Island",
+        "zip": "40205"
+    },
+    "contact": {
+        "phone": "3004285620",
+        "servicePhone": "800965850"
+    },
+    "birthday": "1976-01-04",
+    "ip": "143.212.88.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack late allow unit vote. Under tax hot three account per. Turn ever executive Mrs.",
+        "bio": "Have myself free adult plant top. No sure film every general begin. Time director worker produce."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
