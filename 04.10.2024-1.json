@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Dunn",
+    "age": 25,
+    "address": {
+        "street": "Jennifer Fords",
+        "city": "Virginiabury",
+        "state": "Idaho",
+        "zip": "29815"
+    },
+    "contact": {
+        "phone": "+1-797-663-5115x58633",
+        "servicePhone": "800307375"
+    },
+    "birthday": "2000-19-03",
+    "ip": "87.163.255.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid if paper school wear. Happy remain production research indicate.\nSeven face two send sell dinner throw.\nDream rule agency. Actually cup clearly your. Speech only garden road western range.",
+        "bio": "Future pick partner. Call serve almost green read. World outside long budget church.\nAble heart until level yes."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
